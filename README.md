@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -136,3 +137,7 @@ export default defineConfig([
 
       - Replace placeholder social links, email address, demo URLs, GitHub URLs, and resume file with final personal details.
       - The contact form will show a configuration message until valid EmailJS credentials are added.
+=======
+# portfolio
+portfolio
+>>>>>>> c43cd8e3a951a63210ab3370f9a27b2ebd278191
