@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#030712"/>
+  <circle cx="960" cy="120" r="220" fill="#3B82F6" fill-opacity="0.22"/>
+  <circle cx="900" cy="500" r="260" fill="#8B5CF6" fill-opacity="0.18"/>
+  <circle cx="260" cy="120" r="190" fill="#06B6D4" fill-opacity="0.16"/>
+  <rect x="72" y="72" width="1056" height="486" rx="32" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)"/>
+  <text x="120" y="250" fill="white" font-family="Sora, Arial, sans-serif" font-size="68" font-weight="700">Kabil Kumar</text>
+  <text x="120" y="330" fill="#93C5FD" font-family="Manrope, Arial, sans-serif" font-size="32">Front-End Developer · UI Engineer · React Specialist</text>
+  <text x="120" y="410" fill="#CBD5E1" font-family="Manrope, Arial, sans-serif" font-size="26">Premium frontend portfolio built with React, TypeScript, motion, and product-grade UX.</text>
+</svg>

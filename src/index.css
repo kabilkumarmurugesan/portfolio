@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import './styles/utilities.css';
+
+@layer base {
+  :root {
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  html {
+    @apply bg-slate-50 text-slate-900;
+  }
+
+  html.dark {
+    @apply bg-slate-950 text-white;
+  }
+
+  body {
+    @apply m-0 min-h-screen bg-transparent font-body;
+  }
+
+  #root {
+    @apply min-h-screen;
+  }
+
+  * {
+    @apply border-slate-200;
+  }
+
+  ::selection {
+    @apply bg-sky-400/30 text-slate-950 dark:text-white;
+  }
+
+  a {
+    @apply no-underline;
+  }
+}
